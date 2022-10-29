@@ -52,3 +52,23 @@ task run -- -v
 ```
 
 5. **Start developing!**
+
+
+## Building
+
+To build the application, run the following command:
+
+```bash
+task build:prod
+```
+
+### Windows
+
+To build the application for Windows you will need to install [inno setup](https://jrsoftware.org/isdl.php).
+### Linux
+
+To build the application for Linux you will need to install some additional dependencies:
+
+```bash
+sudo apt install build-essential binutils lintian debhelper dh-make devscripts
+```
