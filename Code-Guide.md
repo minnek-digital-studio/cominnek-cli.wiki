@@ -28,3 +28,33 @@ func main() {
    ticket := git_controller.GetTicketNumber()
 }
 ```
+
+### CheckChangesFromOrigin
+Returns a `true` if you are not up to update with remote branch.
+
+```go
+package name
+
+import 	git_controller "github.com/Minnek-Digital-Studio/cominnek/controllers/git"
+
+func main() {
+    if git_controller.CheckChangesFromOrigin() {
+        println("There are changes from origin.")
+    }
+}
+```
+
+## Checkers
+
+### GetChanges
+Check if the branch has changed and download the last changes from the origin.
+
+```go
+package name
+
+import 	checkers "github.com/Minnek-Digital-Studio/cominnek/pkg/git/Checkers"
+
+func main() {
+    checkes.GetChanges(); // this will run `git pull`
+}
+```
